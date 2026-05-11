@@ -1,0 +1,9 @@
+{
+  "name": "Sistem Absensi Terpadu",
+  "description": "Aplikasi absensi multi-peran dengan dashboard khusus untuk Admin, Dosen/Guru, dan Mahasiswa/Siswa.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
